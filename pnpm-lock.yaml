@@ -169,8 +169,8 @@ importers:
   apps/frontend:
     dependencies:
       '@marsidev/react-turnstile':
-        specifier: ^1.6.3
-        version: 1.6.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^1.6.4
+        version: 1.6.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@payloadcms/db-postgres':
         specifier: ^3.94.2
         version: 3.94.2(payload@3.94.2(graphql@16.15.0)(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
@@ -1454,8 +1454,8 @@ packages:
       typescript:
         optional: true
 
-  '@marsidev/react-turnstile@1.6.3':
-    resolution: {integrity: sha512-JdMMArjEVDMs5jnGMBeXl3y6dkMuIXPG4Tu88Uo2Rkf8ujEw/iJ2Yp/3n4kDF3BjJ+bJB9WC19LPWc5a7/4srA==}
+  '@marsidev/react-turnstile@1.6.4':
+    resolution: {integrity: sha512-9LTY0dx3Sm+R3vzDeTQB10qc7Nf1gRntUMJUO0pGjJcwuA7+7qQtX3jyVjtkzExWLAPI+QZlmNwSq/aLPl3iig==}
     peerDependencies:
       react: ^17.0.2 || ^18.0.0 || ^19.0
       react-dom: ^17.0.2 || ^18.0.0 || ^19.0
@@ -5456,7 +5456,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  '@marsidev/react-turnstile@1.6.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@marsidev/react-turnstile@1.6.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
