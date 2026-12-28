@@ -16,9 +16,9 @@ dependencies = [
 [dependency-groups]
 dev = [
     "taskipy>=1.14.1",
-    "basedpyright>=1.40.2",
-    "import-linter>=2.17",
-    "ruff>=0.17.6",
+    "basedpyright>=1.40.3",
+    "import-linter>=2.18",
+    "ruff>=0.17.8",
 ]
 
 [tool.taskipy.tasks]
